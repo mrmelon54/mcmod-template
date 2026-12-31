@@ -1,12 +1,12 @@
 module github.com/mrmelon54/mcmod-template
 
-go 1.22
+go 1.25.0
 
 require (
 	github.com/fatih/color v1.16.0
 	github.com/icholy/replace v0.6.0
 	github.com/wessie/appdirs v0.0.0-20141031215813-6573e894f8e2
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.39.0
 )
 
 require (
